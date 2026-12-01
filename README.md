@@ -1,5 +1,7 @@
 # Ticketing API
 
+[![CI](https://github.com/muffindonor/dotnet-ticketing-api/actions/workflows/ci.yml/badge.svg)](https://github.com/muffindonor/dotnet-ticketing-api/actions/workflows/ci.yml)
+
 A concert-ticketing backend built on .NET 10 whose main job is to never sell the same seat twice, even when hundreds of people click at the same moment.
 
 Customers browse events, hold a seat for 10 minutes and pay through a simulated payment service. Unpaid holds expire and the seat goes back on sale.

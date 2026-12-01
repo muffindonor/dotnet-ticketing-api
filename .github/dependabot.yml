@@ -1,0 +1,19 @@
+version: 2
+updates:
+  # Patch and minor updates, grouped into one weekly pull request.
+  # Major versions are ignored so the project stays on .NET 10, the long-term support release.
+  - package-ecosystem: "nuget"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+    groups:
+      nuget:
+        update-types: ["minor", "patch"]
+    ignore:
+      - dependency-name: "*"
+        update-types: ["version-update:semver-major"]
+
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "weekly"
